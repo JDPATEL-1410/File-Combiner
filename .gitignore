@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production
+/build
+/dist
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.log
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+/temp
+/tmp
+
+# Backend specific
+/backend/uploads/*
+/backend/output/*
+/backend/logs/*
+/backend/temp/*
+/backend/tokens/*
+!/backend/uploads/.gitkeep
+!/backend/output/.gitkeep
+!/backend/logs/.gitkeep
+
+# Package manager
+package-lock.json
+yarn.lock
+
+# Build artifacts
+*.tsbuildinfo
